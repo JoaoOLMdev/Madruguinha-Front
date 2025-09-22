@@ -19,7 +19,7 @@ export default function Hero() {
           ...ou escolha entre os mais acessados.
         </p>
         <div className="w-full h-106 bg-primary-blue flex justify-evenly items-center gap-6">
-          <div className="w-96 h-56 bg-[#1791FF] rounded-lg">
+          <div className="w-96 h-56 bg-[#1791FF] transition-transform duration-200 ease-in-out hover:scale-125 rounded-lg">
             <p className="text-4xl font-semibold ml-5 mt-2 absolute ">
               Encanador
             </p>
@@ -30,7 +30,7 @@ export default function Hero() {
               <img src="/chave_griffo.png" alt="Encanador" className="w-65 " />
             </div>
           </div>
-          <div className="w-96 h-56 bg-[#1791FF] rounded-lg">
+          <div className="w-96 h-56 bg-[#1791FF] transition-transform duration-200 ease-in-out hover:scale-125 rounded-lg">
             <p className="text-4xl font-semibold ml-5 mt-2 absolute ">
               Reboque
             </p>
@@ -41,7 +41,7 @@ export default function Hero() {
               <img src="/guincho.png" alt="Reboque" className="w-60 " />
             </div>
           </div>
-          <div className="w-96 h-56 bg-[#1791FF] rounded-lg">
+          <div className="w-96 h-56 bg-[#1791FF] transition-transform duration-200 ease-in-out hover:scale-125 rounded-lg">
             <p className="text-4xl font-semibold ml-5 mt-2 absolute ">
               Chaveiro
             </p>
@@ -52,6 +52,23 @@ export default function Hero() {
               <img src="/fechadura.png" alt="Encanador" className="w-55 pl-5" />
             </div>
           </div>
+        </div>
+      </section>
+      <section className="w-full h-[801px] bg-white flex">
+        <img src="/encanador.png" alt="encanador" className="" />
+        <div className="flex flex-col justify-evenly items-center gap-6 ml-20 mt-20">
+          <div>
+            <h1 className="w-[1133px] h-40 justify-start text-black text-5xl font-bold ">
+              Você é um prestador de serviços e gostaria de se tornar nosso
+              parceiro?
+            </h1>
+            <p className="w-[838px] justify-start text-gray-500 text-center text-4xl font-medium">
+              Clique abaixo e descubra como transformar o seu negócio.
+            </p>
+          </div>
+          <button className="btn btn-xl item  bg-primary-blue hover:bg-blue-800 rounded-2xl">
+            Saiba Mais
+          </button>
         </div>
       </section>
     </div>
