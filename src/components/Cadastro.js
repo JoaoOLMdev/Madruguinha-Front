@@ -32,7 +32,7 @@ export default function Cadastro() {
               <input
                 type="text"
                 placeholder="Nome Completo"
-                className="w-full text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-normal text-gray-400 bg-transparent outline-none"
+                className="w-full text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-normal text-gray-900 placeholder-gray-400 bg-transparent outline-none autofill:bg-transparent autofill:shadow-[inset_0_0_0px_1000px_rgb(255,255,255)] autofill:text-gray-900"
               />
             </div>
           </div>
@@ -46,7 +46,7 @@ export default function Cadastro() {
               <input
                 type="email"
                 placeholder="email@exemplo.com"
-                className="w-full text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-normal text-gray-400 bg-transparent outline-none"
+                className="w-full text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-normal text-gray-900 placeholder-gray-400 bg-transparent outline-none autofill:bg-transparent autofill:shadow-[inset_0_0_0px_1000px_rgb(255,255,255)] autofill:text-gray-900"
               />
             </div>
           </div>
@@ -60,7 +60,7 @@ export default function Cadastro() {
               <input
                 type="password"
                 placeholder="Senha"
-                className="w-full text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-normal text-gray-400 bg-transparent outline-none"
+                className="w-full text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-normal text-gray-900 placeholder-gray-400 bg-transparent outline-none autofill:bg-transparent autofill:shadow-[inset_0_0_0px_1000px_rgb(255,255,255)] autofill:text-gray-900"
               />
             </div>
           </div>
@@ -74,7 +74,7 @@ export default function Cadastro() {
               <input
                 type="password"
                 placeholder="Confirmar senha"
-                className="w-full text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-normal text-gray-400 bg-transparent outline-none"
+                className="w-full text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-normal text-gray-900 placeholder-gray-400 bg-transparent outline-none autofill:bg-transparent autofill:shadow-[inset_0_0_0px_1000px_rgb(255,255,255)] autofill:text-gray-900"
               />
             </div>
           </div>
