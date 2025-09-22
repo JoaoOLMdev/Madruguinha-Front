@@ -1,6 +1,6 @@
 export default function Navbar() {
   return (
-    <div className="w-full h-28 bg-white flex  items-center justify-between px-20">
+    <div className="w-full h-28 bg-white flex  items-center justify-between px-20 sticky top-0 z-50 ">
       <img className="w-60 h-28" src="/logo_dark.png" alt="Logo" />
       <div className="flex justify-center items-center gap-6">
         <div className="w-28 text-center justify-start text-primary-blue text-xl font-normal ">
