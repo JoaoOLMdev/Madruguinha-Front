@@ -1,0 +1,16 @@
+export default function Navbar() {
+  return (
+    <div className="w-full h-28 bg-white flex  items-center justify-between px-20">
+      <img className="w-60 h-28" src="/logo_dark.png" alt="Logo" />
+      <div className="flex justify-center items-center gap-6">
+        <div className="w-28 text-center justify-start text-primary-blue text-xl font-normal ">
+          Criar Conta
+        </div>
+        <div className="w-0.5 h-7 bg-primary-blue"></div>
+        <button className="btn btn-lg w-26 bg-primary-blue hover:bg-blue-800 rounded-xl">
+          Entrar
+        </button>
+      </div>
+    </div>
+  );
+}
