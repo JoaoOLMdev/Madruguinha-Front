@@ -2,52 +2,85 @@ import Link from "next/link";
 
 export default function Login() {
   return (
-    <div className="w-[1920px] h-[918px] relative bg-white overflow-hidden">
-      <div className="w-[1920px] h-[918px] left-0 top-0 absolute bg-primary-blue"></div>
-      <img className="w-full h-screen absolute" src="bg-login.png" />
-      <div className="w-[662px] h-[511px] left-[966px] top-[193px] absolute">
-        <div className="w-[662px] h-[511px] left-0 top-0 absolute bg-white rounded-3xl"></div>
-        <div className="w-96 h-11 p-2.5 left-[112px] top-[168px] absolute rounded-lg outline outline-offset-[-1px] outline-lines outline-gray-300 inline-flex justify-start items-center gap-2.5">
-          <div className="justify-start  font-normal text-gray-400">
-            email@exemplo.com
+    <div className="w-full min-h-screen relative bg-white overflow-hidden">
+      <div className="w-full min-h-screen absolute bg-primary-blue"></div>
+      <img
+        className="w-full h-screen absolute object-cover"
+        src="bg-login.png"
+      />
+
+      {/* Login Form Container - Positioned on the right side */}
+      <div className="w-72 sm:w-80 md:w-84 lg:w-80 xl:w-[520px] 2xl:w-[580px] h-auto absolute right-6 sm:right-8 md:right-10 lg:right-12 xl:right-20 2xl:right-24 top-1/2 transform -translate-y-1/2">
+        <div className="bg-white rounded-3xl p-6 sm:p-7 md:p-7 lg:p-4 xl:p-12 2xl:p-14 shadow-2xl max-h-[90vh] overflow-y-auto">
+          {/* Title */}
+          <div className="text-center mb-3 sm:mb-4 md:mb-4 lg:mb-1 xl:mb-8">
+            <h1 className="text-lg sm:text-xl md:text-xl lg:text-base xl:text-4xl 2xl:text-5xl font-medium text-black leading-tight tracking-tight">
+              Conecte-se a sua Conta
+            </h1>
+            <p className="text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-normal text-gray-800 mt-2 sm:mt-2.5 md:mt-2.5 lg:mt-1 xl:mt-5 leading-tight">
+              Digite seu email e senha abaixo para conectar-se
+            </p>
           </div>
-        </div>
-        <div className="left-[112px] top-[140px] absolute justify-start text-text-black text-base font-medium text-black">
-          Endereço de Email
-        </div>
-        <div className="left-[112px] top-[235px] absolute justify-start text-text-black text-base font-medium text-black">
-          Senha
-        </div>
-        <div className="w-96 h-11 p-2.5 left-[112px] top-[263px] absolute rounded-lg outline outline-gray-300 outline-offset-[-1px] outline-lines inline-flex justify-start items-center gap-2.5">
-          <div className="justify-start text-text-light text-base font-normal text-gray-400">
-            Senha
+
+          {/* Email Field */}
+          <div className="mb-3 sm:mb-4 md:mb-4 lg:mb-1.5 xl:mb-7">
+            <label className="block text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-medium text-black mb-1 sm:mb-1.5 md:mb-1.5 lg:mb-0.5 xl:mb-3">
+              Endereço de Email
+            </label>
+            <div className="w-full h-9 sm:h-10 md:h-10 lg:h-8 xl:h-14 2xl:h-16 p-2 sm:p-2.5 md:p-2.5 lg:p-1.5 xl:p-4 rounded-lg outline outline-offset-[-1px] outline-gray-300 flex items-center">
+              <input
+                type="email"
+                placeholder="email@exemplo.com"
+                className="w-full text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-normal text-gray-400 bg-transparent outline-none"
+              />
+            </div>
           </div>
-        </div>
-        <div className="w-96 h-11 p-2.5 left-[112px] top-[358px] absolute bg-primary-blue rounded-lg outline  outline-offset-[-1px] outline-primary-blue inline-flex justify-center items-center gap-2.5">
-          <button className="justify-start text-white text-lg font-medium">
-            Entrar
-          </button>
-        </div>
-        <div className="left-[186px] top-[421px] absolute justify-start text-text-light text-lg font-medium text-gray-600">
-          Não possui uma conta?
-        </div>
-        <Link
-          href="/cadastro"
-          className="left-[380px] top-[421px] absolute justify-start text-text-black text-lg font-medium underline text-black"
-        >
-          Registre-se
-        </Link>
-        <div className="left-[149px] top-[76px] absolute justify-start text-text-light text-base font-normal leading-[64px] tracking-tight text-gray-800">
-          Digite seu email e senha abaixo para conectar-se
-        </div>
-        <div className="w-96 h-28 left-[144px] top-[35px] absolute justify-start text-text-black text-3xl font-medium  leading-[64px] tracking-tight text-black">
-          Conecte-se a sua Conta
+
+          {/* Password Field */}
+          <div className="mb-4 sm:mb-5 md:mb-5 lg:mb-2 xl:mb-8">
+            <label className="block text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-medium text-black mb-1 sm:mb-1.5 md:mb-1.5 lg:mb-0.5 xl:mb-3">
+              Senha
+            </label>
+            <div className="w-full h-9 sm:h-10 md:h-10 lg:h-8 xl:h-14 2xl:h-16 p-2 sm:p-2.5 md:p-2.5 lg:p-1.5 xl:p-4 rounded-lg outline outline-gray-300 outline-offset-[-1px] flex items-center">
+              <input
+                type="password"
+                placeholder="Senha"
+                className="w-full text-xs sm:text-sm md:text-sm lg:text-xs xl:text-xl 2xl:text-2xl font-normal text-gray-400 bg-transparent outline-none"
+              />
+            </div>
+          </div>
+
+          {/* Login Button */}
+          <div className="mb-4 sm:mb-5 md:mb-6 lg:mb-2 xl:mb-9">
+            <button className="w-full h-10 sm:h-11 md:h-12 lg:h-9 xl:h-16 2xl:h-18 bg-primary-blue rounded-lg outline outline-offset-[-1px] outline-primary-blue flex justify-center items-center text-white text-xs sm:text-sm md:text-lg lg:text-sm xl:text-2xl 2xl:text-3xl font-medium hover:bg-blue-600 transition-colors">
+              Entrar
+            </button>
+          </div>
+
+          {/* Register Link */}
+          <div className="text-center">
+            <span className="text-xs sm:text-sm md:text-lg lg:text-sm xl:text-2xl 2xl:text-3xl font-medium text-gray-600">
+              Não possui uma conta?{" "}
+            </span>
+            <Link
+              href="/cadastro"
+              className="text-xs sm:text-sm md:text-lg lg:text-sm xl:text-2xl 2xl:text-3xl font-medium underline text-black hover:text-primary-blue transition-colors"
+            >
+              Registre-se
+            </Link>
+          </div>
         </div>
       </div>
-      <Link href="/">
+
+      {/* Logo */}
+      <Link
+        href="/"
+        className="absolute top-4 left-4 sm:top-6 sm:left-6 md:top-8 md:left-8 lg:top-10 lg:left-10 xl:top-12 xl:left-12 2xl:top-16 2xl:left-16"
+      >
         <img
-          className="w-64 h-32 left-[22px] top-[18px] absolute"
+          className="w-32 h-16 sm:w-40 sm:h-20 md:w-48 md:h-24 lg:w-56 lg:h-28 xl:w-64 xl:h-32 2xl:w-72 2xl:h-36 object-contain"
           src="logo_light.png"
+          alt="Logo"
         />
       </Link>
     </div>
