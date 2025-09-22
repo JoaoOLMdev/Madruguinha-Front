@@ -30,21 +30,18 @@ function Footer() {
               <h2 className="text-xl font-bold md:text-2xl">Seções</h2>
               <div
                 className="hover:underline text-lg md:text-xl cursor-pointer transition-all duration-200"
-                prefetch
                 href="/"
               >
                 Home
               </div>
               <div
                 className="hover:underline text-lg md:text-xl cursor-pointer transition-all duration-200"
-                prefetch
                 href="/servicos"
               >
                 Serviços
               </div>
               <div
                 className="hover:underline text-lg md:text-xl cursor-pointer transition-all duration-200"
-                prefetch
                 href="/perfil"
               >
                 Meu Perfil
