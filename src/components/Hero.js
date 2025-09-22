@@ -54,7 +54,7 @@ export default function Hero() {
           </div>
         </div>
       </section>
-      <section className="w-full h-[801px] bg-white flex">
+      <section className="w-full h-[801px] bg-white flex justify-around">
         <img src="/encanador.png" alt="encanador" className="" />
         <div className="flex flex-col justify-evenly items-center gap-6 ml-20 mt-20">
           <div>
@@ -66,7 +66,7 @@ export default function Hero() {
               Clique abaixo e descubra como transformar o seu negócio.
             </p>
           </div>
-          <button className="btn btn-xl item  bg-primary-blue hover:bg-blue-800 rounded-2xl">
+          <button className="w-80 h-24 text-4xl bg-primary-blue rounded-[55px]">
             Saiba Mais
           </button>
         </div>
